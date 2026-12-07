@@ -58,14 +58,16 @@
 </p>
 
 ---
-
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=monisha9797&theme=tokyo-night&hide_border=true&area=true" />
+  <img
+    src="https://github-act-graph.rodriaum.com/graph?username=monisha9797&theme=tokyo-night&hide_border=true&area=true"
+    alt="Monisha's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
----
 
 ## 🤝 Connect With Me
 
