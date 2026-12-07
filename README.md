@@ -27,7 +27,6 @@
 - 💻 Interested in Full Stack Development and Software Engineering.
 - 🌱 Learning Java, Python, JavaScript and SQL.
 - 🚀 Building practical applications and exploring new technologies.
-- 🏆 24-Hour Hackathon Participant.
 - ⚡ Passionate about learning and solving real-world problems.
 
 ---
